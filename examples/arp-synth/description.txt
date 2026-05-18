@@ -1,0 +1,5 @@
+Arpeggiator-style Organelle patch using Faust + Jam.
+
+- `jam.lua` sequences held notes at eighth-note resolution.
+- Knobs control filter cutoff, resonance, modulation depth, and waveform shape.
+- `fsynth.dsp` is the same synth voice as the simple example for easy iteration.

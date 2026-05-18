@@ -1,0 +1,8 @@
+# Build artifacts (Faust externals, intermediate C++, faust temp dirs)
+/build/
+
+# User-local deploy target saved by scripts/setup.sh --organelle-path
+/.organelle-path
+
+# Editor / OS clutter
+.DS_Store

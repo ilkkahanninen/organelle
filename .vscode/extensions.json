@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "glen-anderson.vscode-faust",
+    "timonwong.shellcheck",
+    "foxundermoon.shell-format",
+    "ms-vscode.cpptools",
+    "streetsidesoftware.code-spell-checker"
+  ],
+  "unwantedRecommendations": []
+}

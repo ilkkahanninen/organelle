@@ -1,0 +1,5 @@
+Simple example patch for Organelle M using the template scaffold.
+
+- `main.pd` loads `jam.lua` and routes control messages into Faust.
+- `jam.lua` plays notes directly and reflects knob values into synth parameters.
+- `fsynth.dsp` defines a single-voice Faust synth with adjustable filter and amplitude.

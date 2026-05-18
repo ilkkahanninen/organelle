@@ -1,0 +1,6 @@
+Organelle M patch template using Faust + Jam + a minimal Pd host.
+
+- `main.pd` loads `jam.lua` and routes note/control output into the Faust synth.
+- `jam.lua` handles note input and knob messages from Organelle hardware.
+- `fsynth.dsp` defines the voice and standard controls.
+- `compile.sh` builds the Faust external for the patch.
